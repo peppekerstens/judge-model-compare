@@ -88,7 +88,7 @@ seconds against 15 ms for Presidio, so it loses on speed.
 | `gate/Containerfile` | The image. 120 MB, no model and no GPU |
 | `deploy-presidio.sh` | The 2 Presidio containers on the LiteLLM host. `deploy`, `check` and `stop` |
 | `deploy-gate.sh` | The gate on the proof of concept host. `deploy`, `check` and `stop` |
-| `gpu-window.sh` | It frees the GPU of legion-t5 for the test, and gives it back. `open`, `close` and `state` |
+| `gpu-window.sh` | It frees the GPU of legion-t5 for the test, and gives it back. `open` stops the Alpha 2 voice LLM (container `alpha2-voice-llm`, port 11437). `close` starts it again. The embed and rerank tiers stay off since 2026-10-30 (owner decision). `close` stops them if they run. `open`, `close` and `state` |
 | `build-cases.py` | It adds the `must_mask` list to the 24 bench cases |
 | `pii_cases.jsonl` | The 24 cases, with the strings that must not leak |
 | `pii_bench.py` | The decision measurement. It writes a result file into `results/` |
@@ -264,7 +264,8 @@ holds a spaCy model, and 4 GB is not enough next to the LiteLLM stack.
 ## 6. The open points
 
 1. **The fork and `llama-rerank` share port 11436 and the same card.** Only one
-   of the 2 runs. `gpu-window.sh` switches between them in 1 command.
+   of the 2 runs. Since 2026-10-30, `llama-rerank` is off and disabled (owner
+   decision), and `gpu-window.sh` switches between the fork and the voice LLM.
    A `/health` of 200 on that port proves nothing, because `llama-rerank` is
    also a llama-server and answers it. `/healthz` of the gate therefore sends
    1 small decision, and it reports `decision_endpoint` true or false.
