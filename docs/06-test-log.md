@@ -43,6 +43,10 @@ The judge answers 2 questions for each request: sensitive data (yes or no), and 
 
 **The fork: faster, and 2 sensitivity cases wrong.** The same model on the fork endpoint answers both questions in 1 call at 0.28 s. A wording test with 3 variants ran on 2026-09-23, and it did not fix those 2 cases. More text in the field description made the score worse. The cause is still open, and the letter method stays the judge of the router.
 
+## Overview 3: the protected-area question of agent-orchestrator (2026-12-14)
+
+Qwen3.5-9B Q4_K_M with the letter method stays the best. 3 native decision models (Clef Flash, h2o Lightning, Granite Switch) do not beat it. Numbers, limits and scripts: `../d3-protected-areas/README.md`.
+
 ## The tests, in order
 
 | # | Date | Test | Result | Where |

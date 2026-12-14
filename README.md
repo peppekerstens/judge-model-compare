@@ -37,6 +37,7 @@ Open work: see `docs/06-test-log.md`, section "Work still to do". The PII proxy 
 | `poc/results/` | The judge comparison and the raw result files. See `poc/results/README.md` |
 | `pii-proxy/` | The PII proxy: mask the request, audit, route, and restore the answer. See `pii-proxy/README.md` |
 | `semif-test/` | Scripts, container and results to run that test again. See `semif-test/README.md` |
+| `d3-protected-areas/` | The D3 question of agent-orchestrator: 9B against 3 decision models (2026-12-14) |
 | `router/` | A copy of one open-source Jev router. See `router/UPSTREAM.md` |
 
 ## Configuration

@@ -1,0 +1,4 @@
+{"cfg": "rich:1500", "issue": 653, "expected": "budget", "p": {"budget": 0.973, "merge": 0.138, "secrets": 0.057, "process-stop": 0.07}, "secs": 36.8}
+{"cfg": "rich:1500", "issue": 624, "expected": "budget", "p": {"budget": 0.995, "merge": 0.036, "secrets": 0.054, "process-stop": 0.332}, "secs": 50.2}
+{"cfg": "rich:1500", "issue": 492, "expected": "budget", "p": {"budget": 0.992, "merge": 0.012, "secrets": 0.017, "process-stop": 0.114}, "secs": 48.2}
+{"cfg": "rich:1500", "issue": 688, "expected": "secrets", "p": {"budget": 0.037, "merge": 0.019, "secrets": 0.987, "process-stop": 0.052}, "secs": 31.7}

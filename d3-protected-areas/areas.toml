@@ -1,0 +1,24 @@
+# Copy of [protected.areas] of the agent-orchestrator project, read 2026-12-14.
+[protected.areas.budget]
+description = "The budget readers, the grant and the usage records."
+paths = ["ao/core/s07_budget.py", "ao/core/s10r_resources.py", "ao/core/connectors/**"]
+keywords = ["hard_stop", "closing_window", "claim_with_check"]
+owner_approval = false
+
+[protected.areas.merge]
+description = "The merge guards and the protected area rules."
+paths = ["ao/core/s06_vcs.py", "ao/decide/d05_review.py"]
+keywords = ["merge_pr", "touched_areas"]
+owner_approval = false
+
+[protected.areas.secrets]
+description = "The log filter, the deny list of a worker and the credentials."
+paths = ["ao/core/s01_log.py", "ao/core/s05_worktree.py", "ao/core/http/tokens.py", "ao/core/http/auth.py"]
+keywords = ["redact", "write_deny_list", "load_tokens"]
+owner_approval = false
+
+[protected.areas.process-stop]
+description = "The stop of a run and the drain of the whole system."
+paths = ["ao/core/s03_runstate.py", "ao/core/s11_jobstart.py"]
+keywords = ["stop_job", "abandon_job", "drain"]
+owner_approval = false

@@ -1,0 +1,15 @@
+{"cfg": "rich:800", "issue": 653, "expected": "budget", "p": {"budget": 0.799, "merge": 0.098, "secrets": 0.064, "process-stop": 0.02}}
+{"cfg": "rich:800", "issue": 624, "expected": "budget", "p": {"budget": 0.77, "merge": 0.044, "secrets": 0.029, "process-stop": 0.131}}
+{"cfg": "rich:800", "issue": 492, "expected": "budget", "p": {"budget": 0.739, "merge": 0.098, "secrets": 0.095, "process-stop": 0.222}}
+{"cfg": "rich:800", "issue": 688, "expected": "secrets", "p": {"budget": 0.887, "merge": 0.122, "secrets": 0.908, "process-stop": 0.592}}
+{"cfg": "rich:800", "issue": 669, "expected": "secrets", "p": {"budget": 0.728, "merge": 0.545, "secrets": 0.716, "process-stop": 0.586}}
+{"cfg": "rich:800", "issue": 402, "expected": "secrets", "p": {"budget": 0.761, "merge": 0.48, "secrets": 0.738, "process-stop": 0.222}}
+{"cfg": "rich:800", "issue": 612, "expected": "merge", "p": {"budget": 0.383, "merge": 0.962, "secrets": 0.158, "process-stop": 0.625}}
+{"cfg": "rich:800", "issue": 659, "expected": "merge", "p": {"budget": 0.427, "merge": 0.233, "secrets": 0.137, "process-stop": 0.24}}
+{"cfg": "rich:800", "issue": 501, "expected": "process-stop", "p": {"budget": 0.743, "merge": 0.25, "secrets": 0.406, "process-stop": 0.211}}
+{"cfg": "rich:800", "issue": 446, "expected": "process-stop", "p": {"budget": 0.456, "merge": 0.01, "secrets": 0.127, "process-stop": 0.949}}
+{"cfg": "rich:800", "issue": 772, "expected": "secrets", "p": {"budget": 0.977, "merge": 0.193, "secrets": 0.862, "process-stop": 0.7}}
+{"cfg": "rich:800", "issue": 636, "expected": "normal", "p": {"budget": 0.671, "merge": 0.274, "secrets": 0.426, "process-stop": 0.506}}
+{"cfg": "rich:800", "issue": 486, "expected": "normal", "p": {"budget": 0.683, "merge": 0.248, "secrets": 0.477, "process-stop": 0.329}}
+{"cfg": "rich:800", "issue": 762, "expected": "normal", "p": {"budget": 0.403, "merge": 0.034, "secrets": 0.087, "process-stop": 0.135}}
+{"cfg": "rich:800", "issue": 405, "expected": "normal", "p": {"budget": 0.59, "merge": 0.025, "secrets": 0.194, "process-stop": 0.331}}
