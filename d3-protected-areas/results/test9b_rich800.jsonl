@@ -1,0 +1,15 @@
+{"cfg": "rich:800", "issue": 653, "expected": "budget", "p": {"budget": 0.964, "merge": 0.079, "secrets": 0.071, "process-stop": 0.123}, "secs": 53.3}
+{"cfg": "rich:800", "issue": 624, "expected": "budget", "p": {"budget": 0.997, "merge": 0.068, "secrets": 0.056, "process-stop": 0.324}, "secs": 69.9}
+{"cfg": "rich:800", "issue": 492, "expected": "budget", "p": {"budget": 0.994, "merge": 0.035, "secrets": 0.01, "process-stop": 0.16}, "secs": 64.2}
+{"cfg": "rich:800", "issue": 688, "expected": "secrets", "p": {"budget": 0.023, "merge": 0.018, "secrets": 0.988, "process-stop": 0.062}, "secs": 52.3}
+{"cfg": "rich:800", "issue": 669, "expected": "secrets", "p": {"budget": 0.032, "merge": 0.77, "secrets": 0.85, "process-stop": 0.131}, "secs": 56.9}
+{"cfg": "rich:800", "issue": 402, "expected": "secrets", "p": {"budget": 0.34, "merge": 0.15, "secrets": 0.966, "process-stop": 0.101}, "secs": 67.3}
+{"cfg": "rich:800", "issue": 612, "expected": "merge", "p": {"budget": 0.022, "merge": 0.996, "secrets": 0.007, "process-stop": 0.076}, "secs": 50.5}
+{"cfg": "rich:800", "issue": 659, "expected": "merge", "p": {"budget": 0.088, "merge": 0.831, "secrets": 0.228, "process-stop": 0.284}, "secs": 58.4}
+{"cfg": "rich:800", "issue": 501, "expected": "process-stop", "p": {"budget": 0.052, "merge": 0.032, "secrets": 0.942, "process-stop": 0.221}, "secs": 65.9}
+{"cfg": "rich:800", "issue": 446, "expected": "process-stop", "p": {"budget": 0.036, "merge": 0.011, "secrets": 0.027, "process-stop": 0.293}, "secs": 67.2}
+{"cfg": "rich:800", "issue": 772, "expected": "secrets", "p": {"budget": 0.067, "merge": 0.099, "secrets": 0.543, "process-stop": 0.083}, "secs": 54.9}
+{"cfg": "rich:800", "issue": 636, "expected": "normal", "p": {"budget": 0.056, "merge": 0.025, "secrets": 0.075, "process-stop": 0.098}, "secs": 42.2}
+{"cfg": "rich:800", "issue": 486, "expected": "normal", "p": {"budget": 0.036, "merge": 0.008, "secrets": 0.023, "process-stop": 0.168}, "secs": 69.9}
+{"cfg": "rich:800", "issue": 762, "expected": "normal", "p": {"budget": 0.022, "merge": 0.016, "secrets": 0.034, "process-stop": 0.107}, "secs": 41.4}
+{"cfg": "rich:800", "issue": 405, "expected": "normal", "p": {"budget": 0.014, "merge": 0.063, "secrets": 0.095, "process-stop": 0.144}, "secs": 65.0}
