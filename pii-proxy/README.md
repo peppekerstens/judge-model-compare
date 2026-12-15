@@ -256,7 +256,7 @@ call. The file `results/traffic-v3-cached-2026-09-24.json` keeps that run.
 | Presidio analyzer | LXC 109, next to LiteLLM | 5002 | The image is `mcr.microsoft.com/presidio-analyzer` |
 | Presidio anonymizer | LXC 109 | 5001 | The LiteLLM guardrail needs it. This gate does not use it |
 | The llama.cpp fork | legion-t5 GPU | 11436 | 3,454 MiB. It shares the port with `llama-rerank`, so only one of the 2 runs |
-| The gate | LXC 110, next to the router | 8086 | 120 MB, no model |
+| The gate | any Docker host; the PoC guest was removed on 2026-12-15, see part 9 | 8086 | 120 MB, no model |
 
 The LXC 109 memory went from 4,096 MB to 6,144 MB on 2026-09-24. The analyzer
 holds a spaCy model, and 4 GB is not enough next to the LiteLLM stack.
