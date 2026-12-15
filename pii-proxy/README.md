@@ -83,6 +83,7 @@ seconds against 15 ms for Presidio, so it loses on speed.
 
 | File | What |
 |---|---|
+| `setup.sh` | The one entry point for the whole chain: `check`, `presidio`, `fork`, `gate`, `all`, `bench`, `close`, `status` |
 | `gate.py` | The chain: `mask`, `audit`, `route` and `restore`. It holds the ad-hoc recognizers and both prompt versions |
 | `gate/app.py` | The service. It speaks `/v1/chat/completions`, and it streams |
 | `gate/Containerfile` | The image. 120 MB, no model and no GPU |
@@ -98,6 +99,10 @@ seconds against 15 ms for Presidio, so it loses on speed.
 ### Replay the whole test
 
 Every step reads the addresses from `.env` in the repository root.
+
+The one entry point automates the order: `./pii-proxy/setup.sh check` runs the
+preflight, and `./pii-proxy/setup.sh all` deploys Presidio, the fork and the
+gate, then verifies all 3. The 5 steps below explain what each part does.
 
 1. Raise the memory of the LiteLLM host, on the Proxmox node:
 
@@ -356,7 +361,10 @@ writes it again from `.env` at deploy time.
 
 ### Redeploy the PII chain
 
-The three parts do not live on one host:
+The whole chain is automated. Set `POC_SSH`, `POC_IP` and `POC_DIR` in `.env`
+to the new gate host, then run `./pii-proxy/setup.sh check` and `all`.
+LXC 109 is a strong candidate: the analyzer and the litellm-router already run
+there. The three parts do not live on one host:
 
 1. The Presidio analyzer and anonymizer: LXC 109. Check with
    `./pii-proxy/deploy-presidio.sh check`.
