@@ -335,3 +335,42 @@ route would need them in the analyzer image instead.
 | https://github.com/malteos/awesome-anonymization-for-llms | The reading list for this subject |
 | `../poc/decision-fork/README.md` | The field types of `/v1/decision`, and the security audit of the fork |
 | `../poc/results/README.md` | The judge comparison that picked the model |
+
+## 9. The export and the redeploy, 2026-12-15
+
+The PoC ran on LXC 110 (jev-poc). The owner ordered the removal of this guest
+on 2026-12-15. The PII work continues on a new host.
+
+### What was saved before the removal
+
+The data export lives in the workstation archive `~/archive/jev-poc-2026-12-15/`:
+
+| File | What | sha256 |
+|---|---|---|
+| `decisions.db` | The routing decisions of the router, SQLite | `7c6d03d2234e648afc05a5bc984c55b63275d8ced3ff9477335eac29b56e5512` |
+| `pii-gate.sqlite` | The mask audit of the gate, SQLite | `533a39223b31200c4275c70979a3cc573acfd7cc8e119af04fb2b3fd8a677ba4` |
+| `docker-compose-vm.yml` | The compose file that ran on the guest. It is older than `../poc/docker-compose.yml`: it holds the address of the judge model inline and holds no `GAMING_URL` | `7d4999f3d68c88f62e891befb4aff4690f7a117e150567cc02fff39fc9c39195` |
+
+The `gate.env` of the guest holds a key. It was not exported. `deploy-gate.sh`
+writes it again from `.env` at deploy time.
+
+### Redeploy the PII chain
+
+The three parts do not live on one host:
+
+1. The Presidio analyzer and anonymizer: LXC 109. Check with
+   `./pii-proxy/deploy-presidio.sh check`.
+2. The decision fork: the legion-t5 GPU. `./pii-proxy/gpu-window.sh open`
+   (part 6, point 1).
+3. The gate: any Docker host. Copy this repo, set `.env` with `POC_SSH`,
+   `POC_IP`, `POC_DIR`, `PRESIDIO_ANALYZER_URL`, `DECISION_FORK_URL` and
+   `LITELLM_URL`, then run `./pii-proxy/deploy-gate.sh`.
+
+Then replay the bench of part 3 and the traffic test of part 4b.
+
+### Redeploy the router PoC
+
+`../poc/docker-compose.yml` builds both images from this repo. Set `poc/.env`
+with `SEMIF_LLAMA_URL`, `GAMING_URL` and `OPENCODE_GO_API_KEY`, then run
+`docker compose up -d --build` from the repo root. The judge model runs on the
+GPU host, port 11434. The host provision script is `../poc/provision-hosts.sh`.
