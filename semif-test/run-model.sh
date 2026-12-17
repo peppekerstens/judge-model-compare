@@ -12,7 +12,7 @@ set -euo pipefail
 
 . "$(cd "$(dirname "$0")" && pwd)/../scripts-lib.sh"
 
-LABEL=$1 MODEL=$2 REV=$3 need LEGION_IP
+LABEL=$1; MODEL=$2; REV=$3; need LEGION_IP
 URL=${4:-http://$LEGION_IP:11435}
 BASE=${BUILDBOX_DIR:-/srv/semif-test}
 OUT=runs/$LABEL
@@ -28,7 +28,7 @@ fi
 run() {
   podman run --rm --network host -v "$BASE:$BASE" \
     -e SEMIF_LLAMA_URL="$URL" -e SEMIF_N_PROBS="${SEMIF_N_PROBS:-200}" \
-    -e SEMIF_MAX_TOKENS="${SEMIF_MAX_TOKENS:-16384}" -e HF_TOKEN="${HF_TOKEN:-}" \
+    -e SEMIF_MAX_TOKENS="${SEMIF_MAX_TOKENS:-16384}" -e SEMIF_ENABLE_THINKING="${SEMIF_ENABLE_THINKING:-0}" -e SEMIF_TOKENIZE="${SEMIF_TOKENIZE:-auto}" -e HF_TOKEN="${HF_TOKEN:-}" \
     localhost/semif-remote "$@" </dev/null
 }
 

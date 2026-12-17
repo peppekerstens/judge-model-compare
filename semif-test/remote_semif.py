@@ -39,6 +39,7 @@ from semif_phase1.direct import PROMPT_VERSION, encode_prompt
 URL = os.environ.get("SEMIF_LLAMA_URL", "http://127.0.0.1:11435").rstrip("/")
 N_PROBS = int(os.environ.get("SEMIF_N_PROBS", "200"))
 MAX_TOKENS = int(os.environ.get("SEMIF_MAX_TOKENS", "16384"))
+ENABLE_THINKING = os.environ.get("SEMIF_ENABLE_THINKING", "0") == "1"
 
 _TOKENIZERS: dict = {}
 
@@ -84,7 +85,7 @@ def encode_prompt_server(tokenizer, row: dict, max_tokens: int) -> tuple[list[in
     from semif_phase1.core import LETTERS, direct_messages
 
     prompt = tokenizer.apply_chat_template(
-        direct_messages(row), tokenize=False, add_generation_prompt=True, enable_thinking=False
+        direct_messages(row), tokenize=False, add_generation_prompt=True, enable_thinking=ENABLE_THINKING
     )
     prompt_hash = digest(prompt)
     bos = tokenizer.bos_token or ""
@@ -169,7 +170,7 @@ def check_tokenizer(tokenizer) -> dict:
     text = tokenizer.apply_chat_template(
         [{"role": "system", "content": "Answer with one letter."},
          {"role": "user", "content": '{"evidence": "Die Katze schläft. 2026-09-22, €15,000", "options": ["A", "B"]}'}],
-        tokenize=False, add_generation_prompt=True, enable_thinking=False,
+        tokenize=False, add_generation_prompt=True, enable_thinking=ENABLE_THINKING,
     )
     hf = tokenizer.encode(text, add_special_tokens=False)
     gguf = _post("/tokenize", {"content": text, "add_special": False, "parse_special": True})["tokens"]
