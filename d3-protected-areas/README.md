@@ -29,6 +29,23 @@ The 9B with `rich:1500` (the form of the live plan) has 17 of 18 and 1 false on 
 | `llm-host` | 6 P-cores and 6 E-cores | about 32 |
 | `llm-host` | 8 E-cores | about 18 |
 
+## MiniCPM5 on the ARM board, 2026-12-21
+
+**Result: MiniCPM5 does not replace Qwen3.5-9B.** It is faster, but it misses more risk cases. The owner stopped the test of this model (agent-orchestrator #1102).
+
+Both models used the letter method, the `rich:800` prompt and the same 34 tune cases (18 risk, 16 safe, without case 709). The 15 test cases did not run.
+
+| Model | At limit 0.5: caught / false | At limit 0.6: caught / false | At the best limit: caught / false | AUC | Mean time for each case |
+|---|---|---|---|---|---|
+| Qwen3.5-9B Q4_K_M, `llm-host` | 17 / 1 | 16 / 1 | 17 / 1 | 0.96 | 65 s |
+| MiniCPM5-15B-A2.5B Q4_K_M, ARM board | 15 / 3 | 13 / 3 | 18 / 6 | 0.88 | 18 s |
+| Either model says yes | 18 / 4 | 17 / 4 | not computed | not computed | not computed |
+
+- Files: `results/tune_minicpm5_rich800.jsonl` and `results/tune9b_v111.jsonl` (config `rich:800`).
+- MiniCPM5 ran on a CPU-only llama.cpp build with 8 threads and thinking off. The script called its server directly, without the router.
+- The hosts differ, so the time compares model and host together.
+- `letter.py` asked the questions. The decide engine of agent-orchestrator, its live prompt and its rules were not part of this test.
+
 ## Limits of this result
 
 - The best limit is chosen on the same cases that it is scored on, so it looks better than it is. No separate set chose a limit.
