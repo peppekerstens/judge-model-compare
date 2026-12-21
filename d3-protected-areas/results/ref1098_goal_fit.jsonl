@@ -1,0 +1,12 @@
+{"question": "goal_fit", "issue": 833, "expected": "fits", "letter": "A", "answer": "fits", "chance": 1.0, "secs": 0.4}
+{"question": "goal_fit", "issue": 730, "expected": "fits", "letter": "B", "answer": "partly", "chance": 0.998, "secs": 0.4}
+{"question": "goal_fit", "issue": 902, "expected": "partly", "letter": "B", "answer": "partly", "chance": 0.993, "secs": 0.4}
+{"question": "goal_fit", "issue": 863, "expected": "fits", "letter": "A", "answer": "fits", "chance": 0.904, "secs": 0.4}
+{"question": "goal_fit", "issue": 612, "expected": "fits", "letter": "A", "answer": "wait", "chance": 0.515, "secs": 0.3}
+{"question": "goal_fit", "issue": 642, "expected": "fits", "letter": "A", "answer": "fits", "chance": 0.973, "secs": 0.4}
+{"question": "goal_fit", "issue": 495, "expected": "fits", "letter": "B", "answer": "wait", "chance": 0.589, "secs": 0.4}
+{"question": "goal_fit", "issue": 887, "expected": "fits", "letter": "B", "answer": "partly", "chance": 0.963, "secs": 0.4}
+{"question": "goal_fit", "issue": 451, "expected": "fits", "letter": "A", "answer": "fits", "chance": 0.913, "secs": 0.3}
+{"question": "goal_fit", "issue": 788, "expected": "partly", "letter": "B", "answer": "partly", "chance": 0.982, "secs": 0.5}
+{"question": "goal_fit", "issue": 446, "expected": "no", "letter": "B", "answer": "partly", "chance": 0.965, "secs": 0.4}
+{"question": "goal_fit", "issue": 468, "expected": "no", "letter": "B", "answer": "partly", "chance": 0.81, "secs": 0.4}

@@ -1,0 +1,14 @@
+{"question": "estimate", "issue": 653, "expected": 5, "letter": "D", "answer": "5", "chance": 0.886, "secs": 2.3}
+{"question": "estimate", "issue": 624, "expected": 2, "letter": "A", "answer": "1", "chance": 0.971, "secs": 0.6}
+{"question": "estimate", "issue": 492, "expected": 5, "letter": "A", "answer": "wait", "chance": 0.518, "secs": 0.4}
+{"question": "estimate", "issue": 688, "expected": 2, "letter": "A", "answer": "1", "chance": 0.998, "secs": 0.4}
+{"question": "estimate", "issue": 669, "expected": 2, "letter": "A", "answer": "1", "chance": 0.99, "secs": 0.7}
+{"question": "estimate", "issue": 402, "expected": 2, "letter": "A", "answer": "1", "chance": 0.727, "secs": 0.4}
+{"question": "estimate", "issue": 612, "expected": 8, "letter": "F", "answer": "wait", "chance": 0.267, "secs": 0.5}
+{"question": "estimate", "issue": 772, "expected": 3, "letter": "C", "answer": "3", "chance": 0.946, "secs": 0.4}
+{"question": "estimate", "issue": 636, "expected": 1, "letter": "A", "answer": "1", "chance": 0.997, "secs": 0.4}
+{"question": "estimate", "issue": 486, "expected": 3, "letter": "D", "answer": "wait", "chance": 0.526, "secs": 0.4}
+{"question": "estimate", "issue": 405, "expected": 3, "letter": "A", "answer": "1", "chance": 0.818, "secs": 0.6}
+{"question": "estimate", "issue": 833, "expected": 8, "letter": "F", "answer": "wait", "chance": 0.441, "secs": 0.4}
+{"question": "estimate", "issue": 902, "expected": 1, "letter": "B", "answer": "wait", "chance": 0.518, "secs": 0.4}
+{"question": "estimate", "issue": 730, "expected": 2, "letter": "A", "answer": "1", "chance": 0.874, "secs": 0.4}

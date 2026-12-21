@@ -1,0 +1,10 @@
+{"question": "fact_wait", "fact": "board items", "expected": "person", "letter": "B", "answer": "person", "chance": 0.951, "secs": 0.3}
+{"question": "fact_wait", "fact": "sprints", "expected": "person", "letter": "B", "answer": "person", "chance": 0.998, "secs": 0.4}
+{"question": "fact_wait", "fact": "issues peppekerstens/agent-orchestrator", "expected": "person", "letter": "B", "answer": "person", "chance": 0.789, "secs": 0.3}
+{"question": "fact_wait", "fact": "prs peppekerstens/agent-orchestrator", "expected": "person", "letter": "B", "answer": "person", "chance": 0.931, "secs": 0.3}
+{"question": "fact_wait", "fact": "queue", "expected": "proceed", "letter": "B", "answer": "person", "chance": 0.941, "secs": 0.3}
+{"question": "fact_wait", "fact": "leases", "expected": "proceed", "letter": "B", "answer": "person", "chance": 0.962, "secs": 0.3}
+{"question": "fact_wait", "fact": "starts", "expected": "proceed", "letter": "B", "answer": "person", "chance": 0.739, "secs": 0.4}
+{"question": "fact_wait", "fact": "rl", "expected": "proceed", "letter": "B", "answer": "person", "chance": 0.996, "secs": 0.3}
+{"question": "fact_wait", "fact": "ai state local-qwen", "expected": "person", "letter": "B", "answer": "person", "chance": 0.764, "secs": 0.3}
+{"question": "fact_wait", "fact": "project file", "expected": "person", "letter": "B", "answer": "person", "chance": 0.817, "secs": 0.3}
